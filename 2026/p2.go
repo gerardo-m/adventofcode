@@ -44,14 +44,6 @@ func P2(fi *os.File, debug bool) {
 func P2_2(fi *os.File, debug bool) {
 	chunk := make([]byte, 128)
 	var patList = []byte{'r', 'o', 'y', 'g', 'b', 'v'}
-	// var pat = map[byte]int{
-	// 	'r': 0,
-	// 	'o': 1,
-	// 	'y': 2,
-	// 	'g': 3,
-	// 	'b': 4,
-	// 	'v': 5,
-	// }
 	var patCount = map[byte]int{
 		'r': 0,
 		'o': 0,
